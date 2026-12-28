@@ -41,6 +41,6 @@ Tests: the two scripts in `tests/`. They ran in Studio with the upgrade disabled
 
 ## Related
 Free: [roblox-2027-check](https://github.com/chaboss-work/roblox-2027-check) finds the scripts that need this. Paid:
-[Roblox kits](https://3d-room.exz.info) with full Luau source.
+[Roblox kits](https://3d-room.exz.info/?utm_source=github&utm_medium=readme&utm_campaign=roblox-rig-joints) with full Luau source.
 
 MIT license. Not affiliated with Roblox.
